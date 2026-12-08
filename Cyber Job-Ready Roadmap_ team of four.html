@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Cyber Job-Ready Roadmap: team of four</title>
+<meta name="claude:search" content="A 24-week roadmap and reality checklist for a team of four aiming at entry-level cybersecurity jobs. It has a timeline, deadlines, per-member checkboxes, free lab plans for TryHackMe, HackTheBox, OverTheWire and PortSwigger, five portfolio projects and weekly job-hunt quotas.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f2f5f7;--card:#fff;--ink:#14213d;--mut:#586a7e;--line:#d9e2ea;--teal:#0f766e;--ind:#4f46e5;--amb:#b45309;--rose:#be123c;--soft:#e8eef3;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0c141d;--card:#142130;--ink:#e6edf5;--mut:#93a5b9;--line:#26374b;--teal:#2dd4bf;--ind:#9a9bfa;--amb:#fbbf24;--rose:#fb7185;--soft:#1b2c3f;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0c141d;--card:#142130;--ink:#e6edf5;--mut:#93a5b9;--line:#26374b;--teal:#2dd4bf;--ind:#9a9bfa;--amb:#fbbf24;--rose:#fb7185;--soft:#1b2c3f;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 "Instrument Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","Instrument Sans",system-ui,sans-serif;margin:0;line-height:1.15}
+.w{max-width:1040px;margin:0 auto;padding:20px 16px 60px}
+header{display:grid;grid-template-columns:1.2fr 1fr;gap:20px;align-items:end;margin-bottom:18px}
+h1{font-size:clamp(28px,5vw,46px);font-weight:800;letter-spacing:-.02em}
+.sub{color:var(--mut);margin:8px 0 0;max-width:46ch}
+.team{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+.tm{display:grid;grid-template-columns:1fr 90px 40px;gap:8px;align-items:center;margin-top:8px;font-size:13px}
+.tm input{width:100%;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:8px;padding:5px 8px;font:inherit}
+.bar2{height:8px;background:var(--soft);border-radius:9px;overflow:hidden}
+.bar2 i{display:block;height:100%;background:var(--teal);border-radius:9px}
+.big{display:flex;gap:18px;flex-wrap:wrap;align-items:baseline}
+.big b{font:800 30px "Bricolage Grotesque",sans-serif}
+.big span{color:var(--mut);font-size:13px}
+nav{display:flex;gap:6px;overflow-x:auto;margin:6px 0 16px;border-bottom:1px solid var(--line)}
+nav button,.tgl{background:none;border:0;color:var(--mut);font:600 14px "Instrument Sans",sans-serif;padding:10px 14px;cursor:pointer;border-bottom:3px solid transparent;white-space:nowrap}
+nav button.on{color:var(--ink);border-color:var(--teal)}
+button:focus-visible,input:focus-visible{outline:2px solid var(--ind);outline-offset:2px}
+.tgl{margin-left:auto;padding:10px 6px}
+.gw{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 0 10px}
+.gi{min-width:760px;position:relative;padding:0 14px}
+.gh{position:relative;height:26px;margin-left:200px;border-bottom:1px solid var(--line)}
+.gh span{position:absolute;font-size:12px;color:var(--mut);top:2px;transform:translateX(0)}
+.ph{display:flex;margin:0 0 6px 200px;height:22px;gap:2px}
+.ph b{font:600 11px "Instrument Sans";color:#fff;border-radius:5px;padding:3px 6px;overflow:hidden;white-space:nowrap}
+.gr{display:flex;align-items:center;height:28px;border-bottom:1px dashed var(--line)}
+.gl{width:200px;font-size:13px;flex:none;padding-right:8px}
+.gt{flex:1;position:relative;height:100%}
+.gt i{position:absolute;top:6px;height:16px;border-radius:5px}
+.l{background:var(--teal)}.p{background:var(--ind)}.j{background:var(--amb)}.o{background:var(--mut)}
+.gm{position:absolute;top:0;bottom:0;left:214px;right:14px;pointer-events:none}
+.gm u{position:absolute;top:0;bottom:0;width:2px;background:var(--rose);text-decoration:none}
+.gm u::after{content:"Today";position:absolute;top:-2px;left:4px;font-size:11px;color:var(--rose);font-weight:600}
+.lg{display:flex;gap:14px;font-size:12px;color:var(--mut);margin:10px 14px 0;flex-wrap:wrap}
+.lg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px}
+.sec{margin-top:26px}
+.sh{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:8px;flex-wrap:wrap}
+.sh h2{font-size:21px}.sh small{color:var(--mut)}
+.tk{display:flex;gap:12px;justify-content:space-between;align-items:center;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--ind);border-radius:10px;padding:9px 12px;margin-bottom:6px}
+.tk.ok{opacity:.62;border-left-color:var(--teal)}
+.tx small{display:block;color:var(--mut);font-size:12px}.tx small.late{color:var(--rose);font-weight:600}
+.ch{display:flex;gap:2px;flex:none}.mb{display:flex;flex-direction:column;align-items:center;gap:3px;width:54px}.mb small{font-size:11px;color:var(--mut)}
+.ch button{width:30px;height:30px;border-radius:50%;border:1.5px solid var(--line);background:var(--bg);color:var(--mut);font:600 11px "Instrument Sans";cursor:pointer}
+.ch button.on{background:var(--teal);border-color:var(--teal);color:#fff}
+.gd{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.cd{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.cd h3{font-size:18px;margin-bottom:6px}.cd p{margin:6px 0;color:var(--mut);font-size:14px}.cd p b{color:var(--ink)}
+.hr{display:flex;gap:10px;margin:10px 0}
+.hr div{flex:1;background:var(--soft);border-radius:10px;padding:8px 10px;font-size:12px;color:var(--mut)}
+.hr div b{display:block;font:800 22px "Bricolage Grotesque";color:var(--ink)}
+.cn{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;margin-bottom:8px}
+.cn .m{flex:1}.cn .bar2{margin-top:6px}
+.cn button{width:34px;height:34px;border-radius:9px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:18px;cursor:pointer}
+.nm{font:800 22px "Bricolage Grotesque";min-width:70px;text-align:center}
+.nm.beh{color:var(--rose)}.nm.ah{color:var(--teal)}
+pre{background:var(--soft);padding:14px;border-radius:10px;white-space:pre-wrap;font:13px/1.55 "Instrument Sans",system-ui,sans-serif}
+ul{padding-left:20px}li{margin:5px 0}
+.pj{display:none}.pj.on{display:block}
+@media(max-width:760px){header{grid-template-columns:1fr}.tk{flex-direction:column;align-items:flex-start}}
+@media(prefers-reduced-motion:no-preference){.bar2 i{transition:width .4s}}
+</style>
+</head>
+<body>
+<div class="w">
+<header>
+<div>
+<h1>Cyber job-ready in 24 weeks</h1>
+<p class="sub">December 14, 2026 to May 30, 2027. A team of four, about 20 hours a week each: labs, five projects, then a relentless job hunt. Tick your own circle on every task.</p>
+</div>
+<div class="team">
+<div class="big"><div><b id="pct">0%</b> <span>team progress</span></div><div><b id="left">0</b> <span>days left</span></div></div>
+<div class="bar2" style="margin-top:8px"><i id="allbar"></i></div>
+<div id="tm"></div>
+</div>
+</header>
+<nav id="nav"></nav>
+<main id="main"></main>
+</div>
+<script>
+const K="cyberRoadmapV1",D=864e5,START=new Date(2026,11,14),END=new Date(2027,4,30,23,59),W=24,NOW=new Date();
+let S={};try{S=JSON.parse(localStorage.getItem(K))||{}}catch(e){}
+S.names=["Aryan","Soham","Gajju","Pruthvi"];S.done=S.done||{};S.cnt=S.cnt||{};
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}};
+const fmt=d=>d.toLocaleDateString("en-IN",{day:"numeric",month:"short"});
+const PH=[["Launch",0,0,"#64748b","Dec 14 to Dec 20"],["Foundations",1,6,"#0f766e","Dec 21 to Jan 31"],["Offense and build",7,12,"#4f46e5","Feb 1 to Mar 14"],["Portfolio sprint",13,18,"#b45309","Mar 15 to Apr 25"],["Interview mode",19,23,"#be123c","Apr 26 to May 30"]];
+const G=[["Setup",0,0,"o"],["OverTheWire: Bandit, Natas",1,9,"l"],["TryHackMe: basics, then SOC/Jr Pen",1,12,"l"],["PortSwigger fast-track",5,16,"l"],["HackTheBox: Starting Point, Easy",7,18,"l"],["P1 Threat-intel dashboard",3,6,"p"],["P2 Web pentest and report",8,11,"p"],["P3 SOC detection lab",12,15,"p"],["P4 Phishing triage toolkit",14,16,"p"],["P5 DevSecOps pipeline",16,18,"p"],["Profiles, CV, GitHub polish",1,3,"j"],["Applications and cold mail",7,23,"j"],["Freelance and bug bounty",11,23,"j"],["Interview prep",17,23,"j"]];
+const T=[
+["a1",0,"Team charter: roles, Sunday 30-minute sync, 20 hours a week each, one shared board","2026-12-16"],
+["a2",0,"Accounts ready: TryHackMe, HackTheBox, PortSwigger, GitHub organisation, shared task board","2026-12-17"],
+["a3",0,"Lab setup: Kali or Parrot VM, VPN tested on THM and HTB, notes system (one note per room)","2026-12-19"],
+["a4",0,"Fix your weekly time blocks in the calendar and share them with the team","2026-12-20"],
+["b1",1,"OverTheWire Bandit, all levels, with notes on every new command","2027-01-10"],
+["b2",1,"TryHackMe basics: Pre Security, Linux, networking, web fundamentals rooms (free ones first)","2027-01-24"],
+["b3",1,"Python: 5 small security scripts (port scanner, hash checker, log parser, subdomain finder, header checker) on GitHub","2027-01-24"],
+["b4",1,"GitHub profile README, LinkedIn, one-page ATS-friendly CV for each member","2027-01-17"],
+["b5",1,"P1 shipped: Threat-intel dashboard (extend AEGIS) with live demo, README, screenshots","2027-01-31"],
+["b6",1,"First public write-up (a Bandit or THM room) on a blog or LinkedIn","2027-01-31"],
+["c1",2,"Applications go live: 5 a week each, 10 cold emails a week each, tracked in one sheet","2027-02-01"],
+["c2",2,"OverTheWire Natas levels 0 to 20","2027-02-21"],
+["c3",2,"PortSwigger: SQL injection, XSS, authentication, access control (Apprentice and Practitioner)","2027-02-28"],
+["c4",2,"HackTheBox Starting Point tiers 0 to 2, each with a short write-up","2027-02-28"],
+["c5",2,"First freelance pitch: a written-permission security check for a small local business or website","2027-03-01"],
+["c6",2,"P2 shipped: Web pentest of Juice Shop or DVWA with a client-grade PDF report","2027-03-07"],
+["c7",2,"PortSwigger: SSRF, CSRF, file upload, path traversal, command injection, JWT","2027-03-14"],
+["c8",2,"TryHackMe SOC Level 1 or Jr Pen Tester path (free rooms) plus one team CTF","2027-03-14"],
+["d1",3,"P3 shipped: SOC detection lab (Wazuh or ELK, Sysmon, 10 detections mapped to MITRE ATT&CK)","2027-04-04"],
+["d2",3,"PortSwigger fast-track complete (about 100 labs, every one noted)","2027-04-11"],
+["d3",3,"P4 shipped: Phishing triage toolkit (headers, SPF/DKIM/DMARC, URL checks, risk score)","2027-04-11"],
+["d4",3,"HackTheBox: 8 Easy machines solved, each with a write-up","2027-04-18"],
+["d5",3,"P5 shipped: DevSecOps pipeline (Semgrep, Gitleaks, Trivy in GitHub Actions)","2027-04-25"],
+["d6",3,"One real signal: internship offer or interview, or a paid or unpaid freelance gig delivered","2027-04-25"],
+["e1",4,"Portfolio freeze: five polished repos, demo GIFs, one-page portfolio site linked from CV","2027-05-02"],
+["e2",4,"Four mock interviews (interview each other on networking, Linux, web top 10, incident story)","2027-05-16"],
+["e3",4,"Story bank ready: 5 project stories in problem, action, result form","2027-05-16"],
+["e4",4,"Bug bounty or VDP: one valid report, or three CTFs finished as a team","2027-05-30"],
+["e5",4,"Team retro: what failed, what to cut, what to add for the next 12 weeks","2027-05-30"]];
+const L=[
+["OverTheWire","Bandit, Natas, Leviathan, Krypton. All free, no signup.",55,30,"Bandit fully, then Natas 0 to 20.","Linux fluency and the habit of reading source. Skip a level only after one honest hour.","Do not copy passwords from write-ups. Reading one is fine after you solve it."],
+["TryHackMe","Free rooms exist across many topics, but some paths are paywalled. Check what is free today.",120,60,"Foundations rooms, then one SOC or pen-test route.","Take notes per room. Rebuild one room’s attack by hand without hints.","If a room needs a paid plan, swap it for a free room on the same topic."],
+["PortSwigger Academy","Fully free. 250+ labs from Apprentice to Expert.",130,70,"Top 10 web bug classes, Apprentice and Practitioner only.","Before each lab, explain the bug in two sentences. After, write the fix.","Expert labs wait until you have a job offer or a spare month."],
+["HackTheBox","Starting Point and Academy intro modules are free. Free tier gives a few active machines. Retired ones need VIP.",110,55,"Starting Point 0 to 2, then 8 Easy machines.","Every box gets a write-up: recon, foothold, privilege escalation, how to defend it.","No walkthrough until 90 minutes in. Then take one hint, not the whole path."]];
+const PJ=[
+["P1","Threat-intel dashboard","Jan 31","Analysts waste time hopping between threat feeds.","Python, FastAPI or Flask, free tiers of AbuseIPDB, VirusTotal, AlienVault OTX, Chart.js or Leaflet.","Live demo, IOC lookup, map, README with architecture.","APIs, data handling, threat intel."],
+["P2","Web app pentest and report","Mar 7","A client needs to know what is broken and how to fix it.","Burp Community, ffuf, sqlmap, Juice Shop or DVWA hosted by you.","15+ findings with CVSS, proof, fix, and a PDF with an executive summary.","Offensive skill and reporting, the most hired-for habit."],
+["P3","SOC detection lab","Apr 4","Attacks happen; can you see them?","Wazuh or ELK, Sysmon, Atomic Red Team, MITRE ATT&CK.","10 detections, dashboards, one incident write-up.","Blue team, logging, alert tuning."],
+["P4","Phishing triage toolkit","Apr 11","Users report suspicious mail and someone has to judge it.","Python, email header parsing, SPF/DKIM/DMARC checks, VirusTotal API.","CLI plus small web UI, risk score, sample reports.","Email security, automation."],
+["P5","DevSecOps pipeline","Apr 25","Vulnerabilities should fail a build, not reach production.","GitHub Actions, Semgrep, Gitleaks, Trivy, Dependabot on a deliberately weak app.","Before and after findings, a failing-then-passing pipeline.","Secure SDLC, cloud-era hiring keywords."]];
+const C=[["apps","Applications sent",20,"2027-02-01"],["mails","Cold emails sent",40,"2027-02-01"],["local","Local internship contacts (calls, visits, mails)",8,"2027-02-01"],["pitch","Freelance and bug-bounty pitches",4,"2027-03-01"],["posts","Write-ups published",2,"2027-01-04"]];
+let cur="map";
+function stats(){let m=[0,0,0,0],t=0;T.forEach(x=>(S.done[x[0]]||[]).forEach((v,i)=>{if(v){m[i]++;t++}}));return{all:t/(T.length*4),m:m.map(v=>v/T.length)}}
+function head(){const s=stats();document.getElementById("pct").textContent=Math.round(s.all*100)+"%";document.getElementById("allbar").style.width=s.all*100+"%";document.getElementById("left").textContent=Math.max(0,Math.ceil((END-NOW)/D));document.getElementById("tm").innerHTML=S.names.map((n,i)=>`<div class="tm"><b>${n}</b><div class="bar2"><i style="width:${s.m[i]*100}%"></i></div><span>${Math.round(s.m[i]*100)}%</span></div>`).join("")}
+function gantt(){const tot=W*7;let h=`<div class="gw"><div class="gi"><div class="ph">${PH.map(p=>`<b style="background:${p[3]};flex:${p[2]-p[1]+1}" title="${p[4]}">${p[0]}</b>`).join("")}</div><div class="gh">`;
+[[0,"Dec"],[new Date(2027,0,1),"Jan"],[new Date(2027,1,1),"Feb"],[new Date(2027,2,1),"Mar"],[new Date(2027,3,1),"Apr"],[new Date(2027,4,1),"May"]].forEach(([d,l])=>{const x=d===0?0:(d-START)/D/tot*100;h+=`<span style="left:${x}%">${l}</span>`});
+h+="</div>"+G.map(r=>`<div class="gr"><span class="gl">${r[0]}</span><div class="gt"><i class="${r[3]}" style="left:${r[1]/W*100}%;width:${(r[2]-r[1]+1)/W*100}%"></i></div></div>`).join("");
+const x=(NOW-START)/D/tot*100;if(x>=0&&x<=100)h+=`<div class="gm"><u style="left:${x}%"></u></div>`;
+return h+`<div class="lg"><span><i class="l"></i>Labs</span><span><i class="p"></i>Projects</span><span><i class="j"></i>Job hunt</span></div></div></div>`}
+function tasks(ph){return T.filter(x=>x[1]==ph).map(x=>{const d=S.done[x[0]]||[0,0,0,0],due=new Date(x[3]+"T23:59:59"),all=d.every(Boolean),late=!all&&due<NOW,dl=Math.ceil((due-NOW)/D);
+return `<div class="tk ${all?"ok":""}"><div class="tx">${x[2]}<small class="${late?"late":""}">${all?"Done by everyone":late?"Overdue since "+fmt(due):"Due "+fmt(due)+(dl<=7?" (in "+dl+" days)":"")}</small></div><div class="ch">${S.names.map((n,i)=>`<div class="mb"><small>${n}</small><button class="${d[i]?"on":""}" data-k="${x[0]}" data-i="${i}" aria-label="${n}" aria-pressed="${!!d[i]}">${n[0]}</button></div>`).join("")}</div></div>`}).join("")}
+function map(){let h=gantt();PH.forEach((p,i)=>{const ts=T.filter(x=>x[1]==i);let c=0;ts.forEach(x=>(S.done[x[0]]||[]).forEach(v=>c+=v?1:0));h+=`<section class="sec"><div class="sh"><h2>${p[0]}</h2><small>${p[4]}. ${Math.round(c/(ts.length*4)*100)}% done</small></div>${tasks(i)}</section>`});return h}
+function labs(){const R=L.reduce((a,x)=>a+x[2],0),F=L.reduce((a,x)=>a+x[3],0);return `<div class="cd" style="margin-bottom:14px"><h3>Reality check on lab hours</h3><p>Finishing everything free is about <b>${R} hours</b> per person (6 to 9 months at this pace). The fast-track below is about <b>${F} hours</b>, which fits in the first 18 weeks at roughly 10 lab hours a week. Hours are estimates; your own pace may differ by a third either way.</p></div><div class="gd">`+L.map(x=>`<div class="cd"><h3>${x[0]}</h3><p>${x[1]}</p><div class="hr"><div><b>${x[2]}h</b>everything</div><div><b>${x[3]}h</b>fast-track</div></div><p><b>Fast-track scope:</b> ${x[4]}</p><p><b>To actually upskill:</b> ${x[5]}</p><p><b>Rule:</b> ${x[6]}</p></div>`).join("")+`</div>`}
+function proj(){return `<p style="color:var(--mut)">The team builds all five. The lead rotates and everyone leads at least one, so every GitHub profile shows real commits. Each repo needs a README with the problem, architecture, screenshots, how to run it, and what you would do next.</p><div class="gd">`+PJ.map(x=>`<div class="cd"><h3>${x[0]}: ${x[1]}</h3><p><b>Deadline:</b> ${x[2]}</p><p><b>Problem:</b> ${x[3]}</p><p><b>Stack:</b> ${x[4]}</p><p><b>Ship:</b> ${x[5]}</p><p><b>Proves:</b> ${x[6]}</p></div>`).join("")+`</div>`}
+function job(){const e=Math.max(0,Math.ceil((END-NOW)/D/7));return `<p style="color:var(--mut)">Team quotas, counted together. The target line moves every week, so you can see at once if you are behind.</p>`+C.map(c=>{const wk=Math.min(e+Math.floor((NOW-START)/D/7)+1,W),el=Math.max(0,Math.min(Math.floor((NOW-new Date(c[3]))/D/7)+1,Math.ceil((END-new Date(c[3]))/D/7))),tg=el*c[2],a=S.cnt[c[0]]||0,df=a-tg;return `<div class="cn"><div class="m"><b>${c[1]}</b><div style="font-size:12px;color:var(--mut)">${c[2]} a week as a team. Target so far: ${tg}</div><div class="bar2"><i style="width:${tg?Math.min(100,a/tg*100):0}%"></i></div></div><button data-c="${c[0]}" data-d="-1" aria-label="Decrease">−</button><div class="nm ${df<0?"beh":"ah"}">${a}<div style="font-size:11px;font-weight:500">${tg?(df<0?-df+" behind":"on track"):"not started"}</div></div><button data-c="${c[0]}" data-d="1" aria-label="Increase">+</button></div>`}).join("")+`<div class="gd" style="margin-top:18px"><div class="cd"><h3>Where to hunt</h3><ul><li>LinkedIn, Internshala, Naukri, Unstop, Wellfound, company career pages</li><li>Small local IT and security firms: walk in or call, they rarely post openings</li><li>Freelance: written-permission security checks for local sites, then Freelancer or Upwork profiles</li><li>Bug bounty and VDPs on HackerOne or Bugcrowd: only in-scope targets</li></ul></div><div class="cd"><h3>Cold email template</h3><pre>Subject: Final-year student: security help for [Company]
+
+Hi [Name],
+
+We are a team of four building hands-on security projects (web pentest reports, a SOC detection lab, a DevSecOps pipeline). Here is one: [GitHub link].
+
+I would like to contribute as an intern or trainee on [team/area], and I can start [date]. Could I send a short summary of what I can do for you?
+
+Thanks, [Name], [LinkedIn] | [GitHub]</pre></div></div>`}
+function rules(){return `<div class="gd"><div class="cd"><h3>Weekly rhythm</h3><ul><li>Monday to Friday, 3 hours: 1.5 labs, 1 project, 0.5 job hunt</li><li>Saturday, 5 hours: lab or project in a block, plus the weekly application batch</li><li>Sunday: rest, then a 30-minute team sync (what shipped, what is stuck, what is overdue)</li><li>Stuck more than 45 minutes: ask the team before burning an evening</li></ul></div><div class="cd"><h3>Hard truths</h3><ul><li>Entry-level security is competitive. Expect dozens of applications and many silent cold emails before replies; that is why the quotas are high.</li><li>Depth beats speed. A solved lab with a write-up beats three speed-run labs.</li><li>Only test systems you own or have written permission for. This protects your career.</li><li>Intensity at all costs breaks teams. Consistency wins, so keep the rest day.</li><li>Do not wait to feel ready. Applications start in week 7.</li></ul></div><div class="cd"><h3>Boosters to add when stable</h3><ul><li>Monthly team CTFs (picoCTF, CTFtime beginner events)</li><li>A cheap first certificate: eJPT, Security+ or ISC2 CC. Check current costs and free offers first</li><li>Contribute to open source security tools (Nuclei templates, OWASP projects)</li><li>Attend OWASP and null meetups, online or nearby, and ask for a mentor</li><li>Post one learning thread a week on LinkedIn</li></ul></div><div class="cd"><h3>Add or change later</h3><ul><li>Cloud security basics (AWS free tier, IAM misconfigurations)</li><li>Add a 6th project in the specialty each member prefers</li><li>Swap any lab that turns out paywalled for a free equivalent</li></ul></div></div>`}
+const V={map,labs,proj,job,rules},NV=[["map","Roadmap"],["labs","Free labs"],["proj","Projects"],["job","Job engine"],["rules","Rules and boosters"]];
+function draw(){head();document.getElementById("nav").innerHTML=NV.map(n=>`<button class="${cur==n[0]?"on":""}" data-t="${n[0]}">${n[1]}</button>`).join("")+`<button class="tgl" id="th">Light or dark</button>`;document.getElementById("main").innerHTML=V[cur]()}
+document.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
+if(b.dataset.t){cur=b.dataset.t;draw()}
+else if(b.dataset.k){const d=S.done[b.dataset.k]||[0,0,0,0],i=+b.dataset.i;d[i]=d[i]?0:1;S.done[b.dataset.k]=d;save();dbTick(b.dataset.k,i,d[i]);draw()}
+else if(b.dataset.c){S.cnt[b.dataset.c]=Math.max(0,(S.cnt[b.dataset.c]||0)+ +b.dataset.d);save();dbCnt(b.dataset.c);draw()}
+else if(b.id=="th"){const r=document.documentElement,dk=r.dataset.theme?r.dataset.theme=="dark":matchMedia("(prefers-color-scheme: dark)").matches;r.dataset.theme=dk?"light":"dark"}});
+document.addEventListener("change",e=>{if(e.target.dataset.n!==undefined){S.names[+e.target.dataset.n]=e.target.value||"Member "+(+e.target.dataset.n+1);save();draw()}});
+let DB=null;
+function dbTick(k,i,v){if(!DB)return;const r=DB.collection("ticks").doc(k+"_"+i);(v?r.set({k:k,i:i}):r.delete()).catch(()=>{})}
+function dbCnt(c){if(!DB)return;DB.collection("counts").doc(c).set({n:S.cnt[c]||0}).catch(()=>{})}
+draw();
+(async()=>{try{DB=await claude.use("db")}catch(e){}if(!DB)return;
+document.querySelector(".sub").append(" Live sync is on: everyone’s ticks and counts show up for the whole team.");
+DB.collection("ticks").onSnapshot(s=>{const o={};s.docs.forEach(x=>{const v=x.data();(o[v.k]=o[v.k]||[0,0,0,0])[v.i]=1});S.done=o;save();draw()},()=>{});
+DB.collection("counts").onSnapshot(s=>{const o={};s.docs.forEach(x=>o[x.id]=x.data().n||0);S.cnt=o;save();draw()},()=>{})})();
+</script>
+</body>
+</html>
